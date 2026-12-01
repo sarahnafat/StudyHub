@@ -1,0 +1,16 @@
+services:
+  studyhub:
+    build: .
+    ports:
+      - "4173:4173"
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      STUDYHUB_DATA_DIR: /data
+    volumes:
+      - studyhub_data:/data
+    restart: unless-stopped
+
+volumes:
+  studyhub_data:

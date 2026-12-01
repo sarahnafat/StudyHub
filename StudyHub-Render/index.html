@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f3">
+  <title>StudyHub — Glow Batch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="StudyHub dashboard"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span><strong>StudyHub</strong><small>GLOW BATCH</small></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span>Dashboard</button>
+        <button class="nav-item" data-page="years"><span class="nav-icon">▦</span>Academic years</button>
+        <button class="nav-item" data-page="subjects"><span class="nav-icon">◫</span>All subjects</button>
+        <button class="nav-item" data-page="calendar"><span class="nav-icon">▣</span>Exam calendar</button>
+        <button class="nav-item" data-page="discussions"><span class="nav-icon">☷</span>Discussion board</button>
+        <button class="nav-item" data-page="statistics"><span class="nav-icon">▥</span>Class statistics</button>
+      </nav>
+      <div class="side-label side-label-lower">YOUR SPACE</div>
+      <nav class="main-nav"><button class="nav-item" data-page="saved"><span class="nav-icon">♡</span>Saved resources</button><button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span>Settings</button></nav>
+      <div class="sidebar-bottom">
+        <div class="batch-card"><span class="batch-icon">✦</span><div><strong>Glow Batch</strong><small>Dental Student Hub</small></div><span class="online-dot"></span></div>
+        <div class="profile-row"><div class="avatar">GB</div><div><strong id="accountLabel">Student account</strong><small id="accountEmail">Shared student access</small></div><button class="logout-button" id="logoutButton">Log out</button></div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>Glow Batch</span><i>/</i><strong id="crumb">Dashboard</strong></div>
+        <div class="top-actions"><label class="search-box"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search resources, subjects..." aria-label="Search"><kbd>Ctrl K</kbd></label><button class="icon-button" id="themeButton" aria-label="Toggle dark mode">◐</button><div class="top-avatar">GB</div></div>
+      </header>
+      <div class="page-content" id="pageContent" aria-live="polite"></div>
+    </main>
+  </div>
+  <div id="authRoot"></div>
+  <dialog id="modal" class="modal"><div id="modalContent"></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
